@@ -1,63 +1,91 @@
-<!doctype html>
+
+
+<!DOCTYPE html>
+
 <html lang="uk">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090611">
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>PVP VISUAL 2.0</title>
+
 <style>
-:root{--bg:#090611;--panel:#151020;--purple:#9b5cff;--pink:#d66bff;--text:#f7f2ff;--muted:#b9adc9}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#32145b 0%,#120b20 42%,var(--bg) 78%);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
-header{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:auto;padding:24px}
-.logo{font-weight:900;letter-spacing:1px}.logo span{color:var(--pink)}
-nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:14px}
-main{max-width:980px;margin:0 auto;padding:70px 24px 40px;text-align:center}
-.pill{display:inline-block;border:1px solid #7541a8;background:#24123a;color:#dcbcff;border-radius:30px;padding:8px 14px;font-size:13px}
-h1{font-size:clamp(42px,8vw,76px);line-height:1.02;margin:24px 0 16px;letter-spacing:-2px}
-h1 span{background:linear-gradient(90deg,#b78aff,#ee9bff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--muted);font-size:18px;max-width:650px;margin:0 auto 30px;line-height:1.6}
-.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;border-radius:12px;padding:14px 22px;text-decoration:none;font-weight:800}
-.primary{background:linear-gradient(100deg,#8545e8,#c05aff);color:white;box-shadow:0 8px 30px #8c42d855}
-.secondary{border:1px solid #49365e;color:var(--text);background:#171020}
-.notice{max-width:650px;margin:22px auto 0;color:#d4c5e4;font-size:13px;line-height:1.5}
-section{max-width:980px;margin:45px auto;padding:0 24px}
-h2{text-align:center;font-size:28px;margin-bottom:22px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:linear-gradient(145deg,#1c1429,#100c18);border:1px solid #38264c;border-radius:18px;padding:22px;text-align:left}
-.card .emoji{font-size:27px}.card h3{margin:12px 0 8px}.card p{color:var(--muted);line-height:1.55;margin:0;font-size:14px}
-.status{max-width:720px;margin:0 auto;background:#151020;border:1px solid #38264c;border-radius:16px;padding:20px;color:var(--muted);line-height:1.6}
-footer{text-align:center;color:#81748f;padding:35px 20px;font-size:13px}
-@media(max-width:600px){nav{display:none}main{padding-top:48px}}
-</style>
-</head>
-<body>
-<header>
-  <div class="logo">PVP <span>VISUAL</span> 2.0</div>
-  <nav><a href="#features">Можливості</a><a href="#updates">Оновлення</a><a href="#download">Завантаження</a></nav>
-</header>
-<main id="download">
-  <div class="pill">MINECRAFT JAVA • FABRIC</div>
-  <h1>PVP <span>VISUAL 2.0</span></h1>
-  <p class="lead">Зручний візуальний мод для Minecraft. Усе потрібне — в одному компактному інтерфейсі.</p>
-  <div class="actions">
-    <a class="btn primary" href="downloads/PVP_Visual_Source.zip" download>Завантажити файли проєкту</a>
-    <a class="btn secondary" href="#features">Дізнатися більше</a>
-  </div>
-  <p class="notice">Зараз доступний ZIP із файлами проєкту. Це ще не готовий для встановлення мод .jar. Коли буде зібрано готову версію, кнопку можна буде перемкнути на неї.</p>
-</main>
-<section id="features">
-  <h2>Можливості</h2>
-  <div class="cards">
-    <article class="card"><div class="emoji">🛡️</div><h3>Armor HUD</h3><p>Перегляд стану броні прямо на екрані.</p></article>
-    <article class="card"><div class="emoji">⚙️</div><h3>Компактне меню</h3><p>Мінімалістичне вікно без зайвих елементів.</p></article>
-    <article class="card"><div class="emoji">🔄</div><h3>Оновлення</h3><p>Розділ для нових версій і змін. Автоматичне оновлення ще потрібно реалізувати в самому моді.</p></article>
-  </div>
-</section>
-<section id="updates">
-  <h2>Оновлення</h2>
-  <div class="status"><strong style="color:#e4caff">Версія 2.0 — у розробці</strong><br>Підготовка сайту та функцій PVP VISUAL. Підтримка Minecraft 1.21.11 планується; сумісність готового .jar потрібно буде перевірити після збірки.</div>
-</section>
-<footer>© PVP VISUAL 2.0 • Неофіційний фан-проєкт</footer>
-</body>
-</html>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;
+
+ font-family:Arial,sans-serif;
+
+ color:white;
+
+ background:#090713;
+
+}
+
+header{
+
+ padding:22px 7%;
+
+ display:flex;
+
+ justify-content:space-between;
+
+ align-items:center;
+
+ border-bottom:1px solid #29203e;
+
+}
+
+.logo{font-size:23px;font-weight:bold;color:#bd8aff}
+
+.version{color:#a78bfa;font-size:13px}
+
+main{max-width:950px;margin:auto;padding:65px 20px}
+
+.hero{text-align:center}
+
+h1{font-size:clamp(36px,8vw,65px);margin:10px 0}
+
+h1 span{color:#b77aff}
+
+.subtitle{color:#aaa;font-size:17px}
+
+.panel{
+
+ margin:35px auto;
+
+ padding:28px;
+
+ max-width:650px;
+
+ background:#151022;
+
+ border:1px solid #49316c;
+
+ border-radius:20px;
+
+ box-shadow:0 0 35px #7c3aed22;
+
+}
+
+.panel h2{margin-top:0}
+
+.features{
+
+ display:grid;
+
+ grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+
+ gap:14px;
+
+ margin-top:25px;
+
+}
+
+.feature{
